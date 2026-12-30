@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | AYA DEV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css"
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <span class="logo-icon">AYA DEV</span>
+            </a>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="section-header">
+                <h2>Contact</h2>
+                <p>Discutons de votre projet</p>
+            </div>
+            <form class="card contact-form" onsubmit="event.preventDefault(); alert('Merci ! Votre message a bien été noté.');">
+                <div class="form-row">
+                    <input type="text" name="name" placeholder="Votre nom" required>
+                    <input type="email" name="email" placeholder="Votre email" required>
+                </div>
+                <textarea name="message" rows="4" placeholder="Décrivez votre besoin..." required></textarea>
+                <button type="submit" class="btn btn-primary">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 AYA DEV — Tous droits réservés.</p>
+    </footer>
+
+</body>
+
+</html>
